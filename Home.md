@@ -11,5 +11,5 @@ Colecciona todos lo héroes y cumple misiones, estas misiones te darán recompen
 subir de rango tus héroes. Además te vas a enfrentar a villanos y ganar más recompensas
 
 ## Índice
-1. [Pre requisitos](Pre Requisitos)
+1. [Pre requisitos](Pre-Requisitos)
 2. [Instalación](Instalación)
