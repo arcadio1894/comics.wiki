@@ -3,3 +3,5 @@
 * Ejecutar `npm install comics-game`
 * Ejecutar `php artisan migrate:fresh --seed`
 * Presionar `Finish` para terminar la instalación
+
+[Atrás](home)
