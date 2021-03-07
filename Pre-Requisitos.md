@@ -3,3 +3,5 @@
 * Espacio de memoria 200Mb
 * Conexión estable a internet
 * Tarjeta gráfica 
+
+[Atrás](home)
